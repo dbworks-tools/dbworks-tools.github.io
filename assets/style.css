@@ -18,7 +18,7 @@ img, video { max-width: 100%; height: auto; display: block; }
 .top { border-bottom: 1px solid var(--line); background: rgba(11,11,14,.92); position: sticky; top: 0; z-index: 10; backdrop-filter: blur(6px); }
 .top .wrap { display: flex; align-items: center; gap: 24px; min-height: 68px; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--txt); }
-.brand img { width: 34px; height: 34px; }
+.brand img { height: 36px; width: auto; }
 .brand b { font-size: 20px; letter-spacing: .3px; }
 .brand span { color: var(--mut); font-weight: 500; }
 .nav { margin-left: auto; display: flex; gap: 22px; flex-wrap: wrap; }
@@ -94,6 +94,9 @@ footer a { color: var(--mut); }
 @media (max-width: 760px) {
   section { padding: 52px 0; }
   .product { grid-template-columns: 1fr; }
-  .nav { margin-left: 0; width: 100%; gap: 18px; }
+  .top { position: static; }
+  .top .wrap { padding-top: 14px; padding-bottom: 6px; gap: 6px; }
+  .nav { margin-left: 0; width: 100%; gap: 4px 18px; }
+  .nav a { padding: 8px 0; }
   .req th { width: 40%; }
 }
