@@ -24,6 +24,11 @@ img, video { max-width: 100%; height: auto; display: block; }
 .nav { margin-left: auto; display: flex; gap: 22px; flex-wrap: wrap; }
 .nav a { color: var(--mut); text-decoration: none; font-size: 15px; padding: 10px 0; }
 .nav a:hover, .nav a[aria-current] { color: var(--txt); }
+.langs { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.langs a { color: var(--mut); text-decoration: none; font: 600 13px/1 var(--sans); letter-spacing: .5px; padding: 8px 10px; }
+.langs a + a { border-left: 1px solid var(--line); }
+.langs a:hover { color: var(--txt); background: var(--panel2); }
+.langs a[aria-current] { color: #fff; background: var(--acc); }
 
 /* sezioni */
 section { padding: 72px 0; }
@@ -96,7 +101,8 @@ footer a { color: var(--mut); }
   .product { grid-template-columns: 1fr; }
   .top { position: static; }
   .top .wrap { padding-top: 14px; padding-bottom: 6px; gap: 6px; }
-  .nav { margin-left: 0; width: 100%; gap: 4px 18px; }
+  .langs { margin-left: auto; }
+  .nav { margin-left: 0; width: 100%; gap: 4px 18px; order: 3; }
   .nav a { padding: 8px 0; }
   .req th { width: 40%; }
 }

@@ -5,10 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>dB Works Tools – Software per DJ e impianti audio</title>
 <meta name="description" content="dB Works Tools: software pratici per DJ e per chi lavora con impianti audio professionali. Per Windows e Mac.">
+<link rel="alternate" hreflang="it" href="https://dbworks-tools.github.io/">
+<link rel="alternate" hreflang="en" href="https://dbworks-tools.github.io/en/">
+<link rel="alternate" hreflang="de" href="https://dbworks-tools.github.io/de/">
+<link rel="alternate" hreflang="x-default" href="https://dbworks-tools.github.io/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=153">
+<script>
+(function () {
+  try {
+    if (localStorage.getItem('dbw-lang')) return;
+    var l = (navigator.language || '').slice(0, 2).toLowerCase();
+    if (l === 'de' || l === 'en') location.replace(l + '/');
+  } catch (e) {}
+})();
+</script>
 </head>
 <body>
 <header class="top">
@@ -20,6 +33,7 @@
       <a href="dj-folder-sync/">DJ Folder Sync</a>
       <a href="#contatti">Contatti</a>
     </nav>
+    <nav class="langs" aria-label="Lingua"><a href="./" hreflang="it" lang="it" title="Italiano" data-lang="it" aria-current="true">IT</a> <a href="en/" hreflang="en" lang="en" title="English" data-lang="en">EN</a> <a href="de/" hreflang="de" lang="de" title="Deutsch" data-lang="de">DE</a></nav>
   </div>
 </header>
 
@@ -28,7 +42,7 @@
     <div class="wrap">
       <p class="kicker">Software audio · DJ · PA</p>
       <h1>Strumenti pratici per chi lavora con il suono.</h1>
-      <p class="lead">dB Works Tools sviluppa software per DJ e per chi gestisce impianti audio professionali: programmi semplici, che fanno una cosa bene e ti fanno risparmiare tempo prima di suonare o di montare l'impianto.</p>
+      <p class="lead">dB Works Tools sviluppa software per DJ e per chi gestisce impianti audio professionali: programmi semplici, che fanno una cosa bene e ti fanno risparmiare tempo prima di suonare o di montare l&#x27;impianto.</p>
       <div class="btns">
         <a class="btn primary" href="dj-folder-sync/">Scopri DJ Folder Sync</a>
         <a class="btn" href="#software">Tutti i software</a>
@@ -42,7 +56,7 @@
       <p class="lead">Per Windows e Mac, in italiano, inglese e tedesco.</p>
       <div class="card product">
         <div>
-          <span class="tag">DISPONIBILE · v1.5.2</span>
+          <span class="tag">DISPONIBILE · v1.5.3</span>
           <h3 style="font-size: 28px">DJ Folder Sync</h3>
           <p style="margin-bottom: 20px">Le tue cartelle musicali diventano cartelle e playlist in rekordbox, identiche a come le hai organizzate. Le tracce vengono analizzate da rekordbox e sono pronte per CDJ e XDJ.</p>
           <div class="btns">
@@ -50,7 +64,7 @@
             <a class="btn" href="dj-folder-sync/#download">Download gratuito</a>
           </div>
         </div>
-        <a class="shot" href="dj-folder-sync/"><img src="assets/dj-folder-sync-app.jpg" alt="Schermata di DJ Folder Sync con le cartelle e l'anteprima per rekordbox" width="1440" height="900"></a>
+        <a class="shot" href="dj-folder-sync/"><img src="assets/dj-folder-sync-app.jpg" alt="Schermata di DJ Folder Sync con le cartelle e l&#x27;anteprima per rekordbox" width="1440" height="900"></a>
       </div>
       <p class="mut" style="margin-top: 28px">Altri strumenti per DJ e impianti PA sono in preparazione.</p>
     </div>
@@ -62,7 +76,7 @@
       <div class="grid">
         <div class="card"><h3>Fatto da chi suona</h3><p>Ogni programma nasce da un problema reale, in consolle o davanti a un impianto.</p></div>
         <div class="card"><h3>Offline</h3><p>I programmi funzionano senza internet e non inviano i tuoi dati a nessuno.</p></div>
-        <div class="card"><h3>Prova gratis</h3><p>Ogni software ha una versione gratuita: lo provi con la tua musica prima di comprarlo.</p></div>
+        <div class="card"><h3>Prova gratis</h3><p>Ogni software ha una prova gratuita: lo provi con la tua musica prima di comprarlo.</p></div>
         <div class="card"><h3>Tre lingue</h3><p>Interfaccia e manuali in italiano, inglese e tedesco.</p></div>
       </div>
     </div>
@@ -89,5 +103,10 @@
     </nav>
   </div>
 </footer>
+<script>
+document.querySelectorAll('.langs a').forEach(function (a) {
+  a.addEventListener('click', function () { try { localStorage.setItem('dbw-lang', a.dataset.lang); } catch (e) {} });
+});
+</script>
 </body>
 </html>
